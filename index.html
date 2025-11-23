@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Smash</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Cricket Smash</h1>
+        <p class="tag">Score • Smash • Win</p>
+    </header>
+
+    <div class="game-container">
+
+        <!-- Scoreboard -->
+        <section class="scoreboard">
+            <div class="score-box">
+                <h2>Runs</h2>
+                <span id="runs">0</span>
+            </div>
+
+            <div class="score-box">
+                <h2>Wickets</h2>
+                <span id="wickets">0</span>
+            </div>
+
+            <div class="score-box">
+                <h2>Overs</h2>
+                <span id="overs">0.0</span>
+            </div>
+        </section>
+
+        <!-- Animation box -->
+        <div class="animation-box">
+            <img id="ball" src="images/ball.png" alt="ball">
+            <img id="wicket" src="images/wicket.png.jpeg" alt="wicket" style="display:none;">
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="bat-btn">Bat</button>
+            <button id="bowl-btn">Bowl</button>
+            <button id="reset-btn">Reset</button>
+        </div>
+
+        <!-- Commentary -->
+        <div class="commentary">
+            <p id="commentary-text">Match begins! Start by batting.</p>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
